@@ -23,7 +23,11 @@ IT professional with 2+ years of Helpdesk experience transitioning into cybersec
 | # | Case | Category | Tools | Difficulty | Status |
 |---|------|----------|-------|------------|--------|
 | 01 | [WebStrike — Web Server Compromise](./webstrike-investigation.md) | Network Forensics | Wireshark, PCAP, IP Geolocation | Easy | ✅ Completed |
-| 02 | Coming soon | Network Forensics | Wireshark | Easy | 🔄 In Progress |
+| 02 | [VirusTotal Malware Analysis — Flagpro/BlackTech](./virustotal-malware-analysis.md) | Threat Intelligence | VirusTotal, Pyramid of Pain | ✅ Completed |
+| 03 | [SQL Security Auditing](./sql-security-audit.md) | Database Analysis | SQL, MariaDB | ✅ Completed |
+| 04 | [Python IP Allow List Algorithm](./python-ip-allowlist-algorithm.md) | Security Automation | Python 3 | ✅ Completed |
+| 05 | [Linux File Permissions Audit](./linux-file-permissions.md) | Linux Security | chmod, ls -la | ✅ Completed |
+| 06 | [Healthcare Ransomware IR](./incident-response-ransomware.md) | Incident Response | NIST IR, MITRE ATT&CK | ✅ Completed |
 
 ---
 
